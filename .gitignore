@@ -1,0 +1,20 @@
+# Pinecone config (contains API key) — NEVER commit
+pinecone_config*.json
+*config*.json
+!config.example.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

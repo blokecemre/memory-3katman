@@ -1,0 +1,7 @@
+{
+  "api_key": "pcsk_YOUR_PINECONE_API_KEY_HERE",
+  "host": "https://YOUR-INDEX-NAME-XXXXXXX.svc.YOUR-REGION.pinecone.io",
+  "index": "your-index-name",
+  "embedding_model": "multilingual-e5-large",
+  "namespaces": ["wrapup", "knowledge", "strategy"]
+}
