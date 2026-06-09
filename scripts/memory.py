@@ -47,7 +47,7 @@ CONFIG_PATH = Path(os.environ.get(
     str(Path.home() / ".claude" / "memory" / "pinecone_config_3katman.json")
 ))
 ALLOWED_NAMESPACES = {"wrapup", "knowledge", "strategy"}
-ALLOWED_DOMAINS = {"akademik", "egitim", "yazilim", "kisisel", "genel"}
+ALLOWED_DOMAINS = {"akademik", "egitim", "yazilim", "kisisel", "genel", "trading"}
 
 
 def load_config() -> dict:
